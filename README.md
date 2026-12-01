@@ -1,6 +1,7 @@
 Taskly – A Simple Task Management App. 🎉
 
 ✨ Features:
+
 🚀 Splash screen and interactive onboarding experience
 
 📝 Create, edit and delete tasks
@@ -18,13 +19,23 @@ Taskly – A Simple Task Management App. 🎉
 🎨 Clean UI with reusable components and Material Design elements
 
 🛠️ Technologies & Tools:
+
 Kotlin
+
 Android Studio
+
 XML Layouts
+
 MVVM Architecture
+
 Room Database
+
 Hilt
+
 Kotlin Coroutines & Flow
+
 DataStore
+
 Navigation Component
+
 ViewBinding
